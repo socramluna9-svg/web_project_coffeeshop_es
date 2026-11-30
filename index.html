@@ -51,11 +51,111 @@
     </header>
 
     <main class="content" id="reservation">
-        <!-- El contenido de la siguiente parte irá aquí -->
-    </main>
+       <section class="reservation">
+      <h2 class="reservation__title">Reservar una mesa</h2>
+      <form class="reservation__form form">
+        <fieldset class="form__fieldset">
+          <label for="guest-name" class="form__label">
+            Nombre *
+            <input
+              type="text"
+              id="guest-name"
+              name="guest-name"
+              class="form__input"
+              placeholder="Nombre"
+              required
+            />
+          </label>
+
+          <label for="guest-count" class="form__label">
+            Número de comensales *
+            <input
+              type="number"
+              id="guest-count"
+              name="guest-count"
+              class="form__input"
+              placeholder="1-8"
+              min="1"
+              max="8"
+              required
+            />
+          </label>
+
+          <label for="reservation-datetime" class="form__label">
+            Fecha y hora *
+            <input
+              type="datetime-local"
+              id="reservation-datetime"
+              name="reservation-datetime"
+              class="form__input"
+              required
+            />
+          </label>
+
+          <label for="guest-email" class="form__label">
+            Tu correo electrónico *
+            <input
+              type="email"
+              id="guest-email"
+              name="guest-email"
+              class="form__input"
+              placeholder="email@email.com"
+              required
+            />
+          </label>
+        </fieldset>
+
+        <button type="submit" class="form__button">Reservar una mesa</button>
+
+        <label for="terms-checkbox" class="form__label form__label_type_checkbox">
+          <input
+            type="checkbox"
+            id="terms-checkbox"
+            name="terms-checkbox"
+            class="form__checkbox"
+            required
+          />
+          Acepto los términos de uso
+        </label>
+      </form>
+    </section>
+   </main>
 
     <footer class="footer" id="contacts">
-        <!-- Pie de página -->
+      <div class="footer__content">
+        <img
+          src="./images/logo_coffeeshop_light.svg"
+          alt="Logotipo de Triple Espresso"
+          class="footer__logo"
+        />
+        <div class="footer__circle"></div>
+        <div class="footer__social">
+          <h3 class="footer__social-heading">Redes sociales</h3>
+          <ul class="footer__list">
+            <li class="footer__list-item">
+              <a href="#" class="footer__social-link">
+                <img
+                  src="./images/facebook_white.svg"
+                  alt="Icono de Facebook"
+                  class="footer__social-icon"
+                />
+                Facebook
+              </a>
+            </li>
+            <li class="footer__list-item">
+              <a href="#" class="footer__social-link">
+                <img
+                  src="./images/instagram_white.svg"
+                  alt="Icono de Instagram"
+                  class="footer__social-icon"
+                />
+                Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copyright">© 2026 Marco Antonio Perez Luna</p>
     </footer>
 </body>
 </html>
